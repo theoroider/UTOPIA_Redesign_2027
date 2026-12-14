@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Utopia, Kunst- und Jugendverein in Salzburg. Events, Artists, Shop und Infos zum Verein.">
+  <meta name="theme-color" content="#111110">
+  <title>Utopia · Kunst- & Jugendverein Salzburg</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <script type="module" src="./site.mjs"></script>
+</head>
+<body class="route-home">
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="header"><div class="header-inner">
+    <nav id="main-nav" class="navigation" aria-label="Hauptnavigation"><a class="nav-link" href="./artists/">Artists</a><a class="nav-link" href="./events/">Events</a><a aria-current="page" aria-label="Utopia – Startseite" class="nav-link nav-home" href="./"><img src="./assets/brand-wordmark.png" alt="UTOPIA" width="95" height="31"></a><a class="nav-link" href="./shop/">Shop</a><a class="nav-link" href="./about/">About</a></nav>
+    <a class="header-shop" href="./shop/#warenkorb" aria-label="Zum Warenkorb"><span class="bag-icon" aria-hidden="true"></span><span data-cart-count>0</span></a>
+  </div></header>
+  <main id="main"><section class="video-hero" aria-label="Utopia Videosequenz">
+    <video class="hero-video" muted loop playsinline preload="none" poster="./assets/utopia-live.jpg" data-src="./assets/utopia-intro.webm" aria-hidden="true"></video>
+    <h1 class="hero-brand"><img src="./assets/brand-wordmark.png" alt="UTOPIA" width="95" height="31"></h1>
+    <a class="hero-more" href="#utopia">Mehr Infos <span aria-hidden="true">↓</span></a>
+    <button class="video-toggle" type="button" aria-label="Video pausieren" hidden><span aria-hidden="true">Ⅱ</span></button>
+  </section>
+  <div class="home-paper">
+    <section class="home-intro wrap" id="utopia">
+      <div><h2>Was zum F*ck ist Utopia?</h2>
+      <p>Wir sind ein Salzburger Kunst- und Jugendverein. Mit Ausstellungen, Live-Sets und Workshops schaffen wir Platz für junge Kunst und neue Ideen.</p></div>
+      <img src="./assets/brand-exhibition.webp" alt="Schwarz-Weiß-Foto von Besucher:innen im Ausstellungsraum" width="940" height="541" loading="lazy">
+    </section>
+    <section class="section wrap home-program"><div class="section-head"><div><p class="eyebrow"><span class="star" aria-hidden="true">✱</span> BEISPIELPROGRAMM</p><h2>Was geht?</h2></div><a class="button outline" href="./events/">Alle Events</a></div>
+      <div class="grid"><article class="card event-card" data-category="Musik">
+    <a href="./events/freiraum-sessions/">
+    <div class="art sessions" aria-hidden="true"><div class="art-form"></div><span class="print-word">FREI<br>RAUM</span></div>
+    <div class="event-info"><div class="date"><strong>12</strong><span>FEB</span></div>
+      <div><p class="meta">Musik</p><h3>Freiraum Sessions</h3></div><span class="event-arrow" aria-hidden="true">↗</span></div>
+    </a>
+  </article><article class="card event-card" data-category="Workshop">
+    <a href="./events/druck-machen/">
+    <div class="art print" aria-hidden="true"><div class="art-form"></div><span class="print-word">DRUCK<br>MACHEN</span></div>
+    <div class="event-info"><div class="date"><strong>27</strong><span>FEB</span></div>
+      <div><p class="meta">Workshop</p><h3>Druck machen</h3></div><span class="event-arrow" aria-hidden="true">↗</span></div>
+    </a>
+  </article><article class="card event-card" data-category="Ausstellung">
+    <a href="./events/zwischenraeume/">
+    <div class="art spaces" aria-hidden="true"><div class="art-form"></div><span class="print-word">ZWISCHEN<br>RÄUME</span></div>
+    <div class="event-info"><div class="date"><strong>13</strong><span>MÄR</span></div>
+      <div><p class="meta">Ausstellung</p><h3>Zwischenräume</h3></div><span class="event-arrow" aria-hidden="true">↗</span></div>
+    </a>
+  </article></div>
+    </section>
+    <section class="home-cta wrap"><h2>Werde Teil von Utopia.</h2><a class="button primary" href="./about/">Utopia kennenlernen</a><a class="button outline" href="./events/a27/">Zum Open Call</a></section>
+  </div></main>
+  <footer class="footer"><div class="wrap footer-inner"><div><a class="wordmark" href="./"><img src="./assets/brand-wordmark.png" alt="UTOPIA" width="95" height="31"></a><p>Kunst- &amp; Jugendverein · Salzburg</p></div>
+    <nav aria-label="Fußnavigation">
+      <a class="nav-link" href="./info/#hilfe">Hilfe &amp; Kontakt</a><a class="nav-link" href="./info/#services">Services</a>
+      <a class="nav-link" href="./info/#impressum">Impressum</a><a class="nav-link" href="./info/#datenschutz">Datenschutz</a>
+    </nav>
+  </div></footer>
+</body></html>

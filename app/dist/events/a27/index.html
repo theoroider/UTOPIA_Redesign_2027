@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Utopia, Kunst- und Jugendverein in Salzburg. Events, Artists, Shop und Infos zum Verein.">
+  <meta name="theme-color" content="#111110">
+  <title>Utopia Annum 2027 · Utopia Salzburg</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <script type="module" src="../../site.mjs"></script>
+</head>
+<body class="route-events">
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="header"><div class="header-inner">
+    <nav id="main-nav" class="navigation" aria-label="Hauptnavigation"><a class="nav-link" href="../../artists/">Artists</a><a aria-current="location" class="nav-link" href="../../events/">Events</a><a aria-label="Utopia – Startseite" class="nav-link nav-home" href="../../"><img src="../../assets/brand-wordmark.png" alt="UTOPIA" width="95" height="31"></a><a class="nav-link" href="../../shop/">Shop</a><a class="nav-link" href="../../about/">About</a></nav>
+    <a class="header-shop" href="../../shop/#warenkorb" aria-label="Zum Warenkorb"><span class="bag-icon" aria-hidden="true"></span><span data-cart-count>0</span></a>
+  </div></header>
+  <main id="main"><article class="event-detail wrap open-call">
+  <a class="back-link" href="../../events/">← Alle Events</a>
+  <header class="edition-hero">
+    <div><p class="eyebrow">A27 / OPEN CALL</p><h1>Utopia<br>Annum 2027</h1>
+      <p class="event-lede">Du möchtest dein Werk bei A27 zeigen? Trage deine Angaben ein und lade deine Bewerbung als Entwurf herunter. Frist und Einreichadresse folgen.</p>
+    </div>
+  </header>
+  <section class="application-panel" aria-labelledby="application-title">
+    <h2 id="application-title">Bewerbung für A27</h2>
+    <p>Mit * markierte Felder sind Pflichtfelder.</p>
+    <noscript><p>Zum Herunterladen des Entwurfs muss JavaScript aktiviert sein.</p></noscript>
+    <form method="post" id="a27-application">
+      <fieldset disabled>
+        <legend>Über dich</legend>
+        <div class="form-grid">
+          <label>Vorname *<input name="Vorname" autocomplete="given-name" required maxlength="100"></label>
+          <label>Nachname *<input name="Nachname" autocomplete="family-name" required maxlength="100"></label>
+          <label>Künstlername<input name="Künstlername" maxlength="160"></label>
+          <label>Alter in Jahren *<input type="number" name="Alter in Jahren" min="1" step="1" required></label>
+          <label>E-Mail *<input type="email" name="E-Mail" autocomplete="email" required maxlength="254"></label>
+          <label>Wohnort<input name="Wohnort" autocomplete="address-level2" maxlength="120"></label>
+        </div>
+      </fieldset>
+      <fieldset disabled>
+        <legend>Dein Werk</legend>
+        <div class="form-grid">
+          <label>Werkname *<input name="Werkname" required maxlength="160"></label>
+          <label>Entstehungsdatum oder Jahr *<input name="Entstehungsdatum oder Jahr" placeholder="z. B. 2026" required maxlength="60"></label>
+          <label>Sparte oder Medium *<input name="Sparte oder Medium" placeholder="z. B. Fotografie" required maxlength="120"></label>
+          <label>Maße oder Dauer<input name="Maße oder Dauer" placeholder="z. B. 50 × 70 cm" maxlength="120"></label>
+          <label class="form-wide">Beschreibung *<textarea name="Beschreibung" rows="5" required maxlength="3000"></textarea></label>
+          <label class="form-wide">Link zu Werkfotos, Video oder Hörprobe<input type="url" name="Werkdokumentation" placeholder="https://…" maxlength="2048"></label>
+          <label>Portfolio oder Website<input type="url" name="Portfolio" placeholder="https://…" maxlength="2048"></label>
+          <label>Technikbedarf oder Hinweise<input name="Technikbedarf oder Hinweise" maxlength="400"></label>
+        </div>
+      </fieldset>
+      <p id="application-note">Die Website überträgt deine Angaben beim Download nicht.</p>
+      <button class="button primary" type="submit" aria-describedby="application-note" disabled>Entwurf herunterladen ↓</button>
+      <p role="status" data-application-status></p>
+    </form>
+  </section>
+</article></main>
+  <footer class="footer"><div class="wrap footer-inner"><div><a class="wordmark" href="../../"><img src="../../assets/brand-wordmark.png" alt="UTOPIA" width="95" height="31"></a><p>Kunst- &amp; Jugendverein · Salzburg</p></div>
+    <nav aria-label="Fußnavigation">
+      <a class="nav-link" href="../../info/#hilfe">Hilfe &amp; Kontakt</a><a class="nav-link" href="../../info/#services">Services</a>
+      <a class="nav-link" href="../../info/#impressum">Impressum</a><a class="nav-link" href="../../info/#datenschutz">Datenschutz</a>
+    </nav>
+  </div></footer>
+</body></html>

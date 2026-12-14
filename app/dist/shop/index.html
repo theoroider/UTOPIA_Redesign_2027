@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Utopia, Kunst- und Jugendverein in Salzburg. Events, Artists, Shop und Infos zum Verein.">
+  <meta name="theme-color" content="#111110">
+  <title>Shop · Utopia Salzburg</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <script type="module" src="../site.mjs"></script>
+</head>
+<body class="route-shop">
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="header"><div class="header-inner">
+    <nav id="main-nav" class="navigation" aria-label="Hauptnavigation"><a class="nav-link" href="../artists/">Artists</a><a class="nav-link" href="../events/">Events</a><a aria-label="Utopia – Startseite" class="nav-link nav-home" href="../"><img src="../assets/brand-wordmark.png" alt="UTOPIA" width="95" height="31"></a><a aria-current="page" class="nav-link" href="../shop/">Shop</a><a class="nav-link" href="../about/">About</a></nav>
+    <a class="header-shop" href="../shop/#warenkorb" aria-label="Zum Warenkorb"><span class="bag-icon" aria-hidden="true"></span><span data-cart-count>0</span></a>
+  </div></header>
+  <main id="main"><section class="page-intro wrap"><p class="eyebrow"><span class="star" aria-hidden="true">✱</span> EDITIONEN & MERCH</p><h1>Shop</h1><p class="intro-copy">Entwürfe für Prints und Textilien aus dem Utopia-Umfeld.</p></section>
+    <section class="section section-body wrap" aria-label="Shopartikel"><div class="shop-bar"><p class="sample">Demo-Shop</p><button class="button outline" type="button" data-open-cart><span class="bag-icon" aria-hidden="true"></span> Warenkorb (<span data-cart-count>0</span>)</button></div>
+      <div class="grid"><article class="card"><div class="product-art shirt" aria-hidden="true"><span><img src="../assets/brand-wordmark.png" alt="" width="95" height="31"></span></div><div class="card-copy"><p class="meta">Textil</p><h2>Utopia Shirt</h2><p>Schwarzes Shirt mit hellem Utopia-Druck.</p><div class="product-actions"><strong>€ 25,00</strong><button class="button primary" type="button" data-add="shirt">In den Warenkorb</button></div></div></article><article class="card"><div class="product-art poster" aria-hidden="true"><span><img src="../assets/brand-wordmark.png" alt="" width="95" height="31"></span></div><div class="card-copy"><p class="meta">Print</p><h2>Freiraum Poster</h2><p>Kontrastreiches Plakat im A3-Format.</p><div class="product-actions"><strong>€ 12,00</strong><button class="button primary" type="button" data-add="poster">In den Warenkorb</button></div></div></article><article class="card"><div class="product-art tote" aria-hidden="true"><span><img src="../assets/brand-wordmark.png" alt="" width="95" height="31"></span></div><div class="card-copy"><p class="meta">Textil</p><h2>Utopia Tote</h2><p>Naturfarbene Stofftasche mit Utopia-Schriftzug.</p><div class="product-actions"><strong>€ 15,00</strong><button class="button primary" type="button" data-add="tote">In den Warenkorb</button></div></div></article></div>
+    </section>
+    <dialog aria-labelledby="cart-title" class="cart"><div class="cart-head"><h2 id="cart-title">Warenkorb</h2><form method="dialog"><button class="close" aria-label="Warenkorb schließen">×</button></form></div><div data-cart-items></div><p class="cart-note">Demo-Shop. Die Auswahl bleibt in diesem Browser.</p></dialog>
+    <p class="sr-only" role="status" data-cart-status></p></main>
+  <footer class="footer"><div class="wrap footer-inner"><div><a class="wordmark" href="../"><img src="../assets/brand-wordmark.png" alt="UTOPIA" width="95" height="31"></a><p>Kunst- &amp; Jugendverein · Salzburg</p></div>
+    <nav aria-label="Fußnavigation">
+      <a class="nav-link" href="../info/#hilfe">Hilfe &amp; Kontakt</a><a class="nav-link" href="../info/#services">Services</a>
+      <a class="nav-link" href="../info/#impressum">Impressum</a><a class="nav-link" href="../info/#datenschutz">Datenschutz</a>
+    </nav>
+  </div></footer>
+</body></html>
